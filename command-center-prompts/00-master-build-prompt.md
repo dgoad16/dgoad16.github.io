@@ -1,0 +1,1 @@
+$file:/workspace/cc-publish/prompts/00-master-build-prompt.md
