@@ -1,0 +1,1 @@
+$file:/workspace/cc-publish/docs/js/main.js
