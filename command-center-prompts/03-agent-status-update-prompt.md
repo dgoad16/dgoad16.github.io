@@ -1,0 +1,1 @@
+$file:/workspace/cc-publish/prompts/03-agent-status-update-prompt.md
