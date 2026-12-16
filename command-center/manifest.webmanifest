@@ -1,1 +1,18 @@
-$file:/workspace/cc-publish/docs/manifest.webmanifest
+{
+  "name": "Go With Goad Command Center",
+  "short_name": "Goad Command",
+  "description": "David Goad's agent command center for Downriver Michigan.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#07110c",
+  "theme_color": "#07110c",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,1 +1,8 @@
-$file:/workspace/cc-publish/docs/favicon.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Go With Goad">
+  <rect width="64" height="64" rx="14" fill="#07110c"/>
+  <circle cx="32" cy="32" r="26" fill="none" stroke="#49d96c" stroke-width="2"/>
+  <circle cx="32" cy="32" r="20" fill="none" stroke="#22422d" stroke-width="1.5"/>
+  <circle cx="12.5" cy="32" r="2" fill="#49d96c"/>
+  <circle cx="51.5" cy="32" r="2" fill="#49d96c"/>
+  <text x="32" y="37" text-anchor="middle" fill="#fafaf7" font-family="Arial Narrow, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="0.5">G|G</text>
+</svg>

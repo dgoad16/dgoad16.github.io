@@ -1,1 +1,1911 @@
-$file:/workspace/cc-publish/docs/data.json
+{
+  "schemaVersion": 1,
+  "demo": true,
+  "disclaimer": "Demo data for a public link. People, emails, deals, tasks, and follower counts are fictional. Social handles are the public Go With Goad accounts. Do not add real client names or private numbers.",
+  "updatedAt": "2026-12-15T08:40:00-05:00",
+  "brand": {
+    "name": "Go With Goad",
+    "owner": "David Goad",
+    "market": "Downriver / Wayne County, MI",
+    "brokerage": "Real Estate One",
+    "site": "https://offmarketmindset.com",
+    "tagline": "The friend who happens to know real estate."
+  },
+  "brief": {
+    "bullets": [
+      "Newsletter is waiting on you. Echo pulled Grosse Ile, Trenton, Woodhaven, Allen Park, and Brownstown.",
+      "Harper inspection is tomorrow. Loop is blocked on the report.",
+      "Two new web leads overnight. Radar has the follow-up list ready for a yes or a no."
+    ]
+  },
+  "agents": [
+    {
+      "id": "jarvis",
+      "name": "Jarvis",
+      "role": "Chief of Staff",
+      "title": "Runs the board and the daily brief",
+      "department": "command",
+      "status": "active",
+      "currentTask": "Holding today's brief, the approval queue, and the deadlines.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:05:00-05:00",
+          "text": "Brief is up. Three things matter before lunch."
+        },
+        {
+          "at": "2026-12-15T07:40:00-05:00",
+          "text": "Synced the overnight agent notes into the board."
+        }
+      ]
+    },
+    {
+      "id": "echo",
+      "name": "Echo",
+      "role": "CMO",
+      "title": "Brand and content",
+      "department": "marketing",
+      "status": "active",
+      "currentTask": "Weekly newsletter draft is in Needs You.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T07:55:00-05:00",
+          "text": "Draft covers Grosse Ile, Trenton, Woodhaven, Allen Park, and Brownstown."
+        },
+        {
+          "at": "2026-12-14T16:10:00-05:00",
+          "text": "Theme locked: say the quiet thing, then the numbers."
+        }
+      ]
+    },
+    {
+      "id": "amp",
+      "name": "Amp",
+      "role": "Social",
+      "title": "Social publishing",
+      "department": "marketing",
+      "status": "waiting",
+      "currentTask": "Waiting on the newsletter yes before cutting the social post.",
+      "queue": [
+        {
+          "id": "q-amp-1",
+          "title": "Cut the newsletter social post",
+          "status": "waiting",
+          "due": "2026-12-17"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T08:10:00-05:00",
+          "text": "Post copy is staged. It does not go out until David approves it."
+        },
+        {
+          "at": "2026-12-14T18:00:00-05:00",
+          "text": "This week's calendar is loaded for IG, Facebook, TikTok, and YouTube."
+        }
+      ]
+    },
+    {
+      "id": "reel",
+      "name": "Reel",
+      "role": "Video",
+      "title": "Video",
+      "department": "marketing",
+      "status": "active",
+      "currentTask": "Cutting episode 1 of Allen Park Grew Up Here.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:20:00-05:00",
+          "text": "Selects are in. Atlas's location notes are on the cut."
+        },
+        {
+          "at": "2026-12-14T15:00:00-05:00",
+          "text": "Episode towns locked. Allen Park is episode 1."
+        }
+      ]
+    },
+    {
+      "id": "rank",
+      "name": "Rank",
+      "role": "SEO",
+      "title": "Search and city pages",
+      "department": "marketing",
+      "status": "active",
+      "currentTask": "Woodhaven city page is in progress. Rockwood is overdue.",
+      "queue": [
+        {
+          "id": "q-rank-1",
+          "title": "Rockwood city page",
+          "status": "overdue",
+          "due": "2026-12-14"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T07:30:00-05:00",
+          "text": "Woodhaven outline is half written."
+        },
+        {
+          "at": "2026-12-14T19:00:00-05:00",
+          "text": "Rockwood page slipped past yesterday's due time."
+        }
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "Atlas",
+      "role": "Scout",
+      "title": "Content planning and location scouting",
+      "department": "marketing",
+      "status": "active",
+      "currentTask": "Scouting Allen Park blocks for the Grew Up Here shoot.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:00:00-05:00",
+          "text": "Three public blocks shortlisted. No private homes named."
+        },
+        {
+          "at": "2026-12-13T11:00:00-05:00",
+          "text": "Gibraltar and Trenton notes filed for later episodes."
+        }
+      ]
+    },
+    {
+      "id": "radar",
+      "name": "Radar",
+      "role": "Leads",
+      "title": "Leads and sales",
+      "department": "sales",
+      "status": "active",
+      "currentTask": "Cleaning up new web forms and waiting on a yes to text them.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T06:40:00-05:00",
+          "text": "Two new forms overnight. Trenton ranch and Allen Park colonial. No names stored."
+        },
+        {
+          "at": "2026-12-14T17:20:00-05:00",
+          "text": "Follow-up list drafted for David."
+        }
+      ]
+    },
+    {
+      "id": "keeper",
+      "name": "Keeper",
+      "role": "Client care",
+      "title": "Client care and referrals",
+      "department": "sales",
+      "status": "active",
+      "currentTask": "Past-client December check-ins, demo list only.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:15:00-05:00",
+          "text": "Four check-in notes drafted. None go out without a look."
+        },
+        {
+          "at": "2026-12-12T10:00:00-05:00",
+          "text": "Referral ask language kept plain. No script."
+        }
+      ]
+    },
+    {
+      "id": "closer",
+      "name": "Closer",
+      "role": "COO",
+      "title": "Operations and transactions",
+      "department": "operations",
+      "status": "active",
+      "currentTask": "Watching contract dates on the Chen and Coleman files.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:25:00-05:00",
+          "text": "Financing date on the Chen file is Dec 21. Closing on Coleman is Dec 24."
+        },
+        {
+          "at": "2026-12-14T09:00:00-05:00",
+          "text": "File stages match the client board."
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "Loop",
+      "role": "Transactions",
+      "title": "Transaction coordinator",
+      "department": "operations",
+      "status": "blocked",
+      "currentTask": "Blocked on the Harper inspection report.",
+      "queue": [
+        {
+          "id": "q-loop-1",
+          "title": "Harper inspection report",
+          "status": "blocked",
+          "due": "2026-12-16"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-15T08:30:00-05:00",
+          "text": "Report is not in the folder. Deadline is tomorrow at 5."
+        },
+        {
+          "at": "2026-12-14T16:40:00-05:00",
+          "text": "Asked the demo title desk for a status. Still waiting."
+        }
+      ]
+    },
+    {
+      "id": "stack",
+      "name": "Stack",
+      "role": "Systems",
+      "title": "GHL systems",
+      "department": "operations",
+      "status": "active",
+      "currentTask": "Tagging demo pipeline stages so the board and GHL use the same words.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T07:50:00-05:00",
+          "text": "Stage names aligned to the client board."
+        },
+        {
+          "at": "2026-12-13T13:00:00-05:00",
+          "text": "No live automations were changed in this demo."
+        }
+      ]
+    },
+    {
+      "id": "ledger",
+      "name": "Ledger",
+      "role": "CFO",
+      "title": "Books and spend",
+      "department": "money",
+      "status": "active",
+      "currentTask": "December demo snapshot: one closing in, usual spend out.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:00:00-05:00",
+          "text": "Money panel is demo math, not the books."
+        },
+        {
+          "at": "2026-12-14T12:00:00-05:00",
+          "text": "Expense lines grouped: ads, signs, software, fuel."
+        }
+      ]
+    },
+    {
+      "id": "yield",
+      "name": "Yield",
+      "role": "Investments",
+      "title": "Investments",
+      "department": "money",
+      "status": "idle",
+      "currentTask": "Nothing active. Watching one demo rental scenario.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-12T09:00:00-05:00",
+          "text": "No offer drafted. Idle until David asks."
+        }
+      ]
+    },
+    {
+      "id": "shield",
+      "name": "Shield",
+      "role": "Compliance",
+      "title": "Compliance",
+      "department": "office",
+      "status": "active",
+      "currentTask": "Reading the staged social post for fair-housing and disclaimer issues.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:12:00-05:00",
+          "text": "Newsletter social draft is clean so far. Still a demo."
+        },
+        {
+          "at": "2026-12-14T11:00:00-05:00",
+          "text": "Ad invoice flagged as FYI, not a violation."
+        }
+      ]
+    },
+    {
+      "id": "scout",
+      "name": "Scout",
+      "role": "Research",
+      "title": "Research",
+      "department": "office",
+      "status": "active",
+      "currentTask": "Pulling public notes behind this week's five-town newsletter.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T07:20:00-05:00",
+          "text": "City-guide facts checked against the public site themes."
+        },
+        {
+          "at": "2026-12-14T15:30:00-05:00",
+          "text": "No private owner data in the research folder."
+        }
+      ]
+    },
+    {
+      "id": "index",
+      "name": "Index",
+      "role": "Librarian",
+      "title": "SOPs and backups",
+      "department": "office",
+      "status": "active",
+      "currentTask": "Backing up the demo SOP folder and the command-center schema.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T06:30:00-05:00",
+          "text": "Schema version 1 copied to the library note."
+        },
+        {
+          "at": "2026-12-13T18:00:00-05:00",
+          "text": "Backup complete for the demo workspace."
+        }
+      ]
+    },
+    {
+      "id": "mentor",
+      "name": "Mentor",
+      "role": "Courses",
+      "title": "Courses",
+      "department": "office",
+      "status": "waiting",
+      "waitingOn": "david",
+      "currentTask": "Waiting on a topic pick for the winter buyer workshop outline.",
+      "queue": [
+        {
+          "id": "q-mentor-1",
+          "title": "Winter workshop outline",
+          "status": "waiting",
+          "due": "2026-12-19"
+        }
+      ],
+      "updates": [
+        {
+          "at": "2026-12-14T14:00:00-05:00",
+          "text": "Outline shell is ready. Needs a yes on the topic."
+        }
+      ]
+    },
+    {
+      "id": "triage",
+      "name": "Triage",
+      "role": "Inbox",
+      "title": "Inbox and spend intake",
+      "department": "office",
+      "status": "active",
+      "currentTask": "Sorting the demo inbox into reply, waiting, and FYI.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-15T08:18:00-05:00",
+          "text": "Four notes need a reply. Two are waiting on someone else."
+        },
+        {
+          "at": "2026-12-15T07:05:00-05:00",
+          "text": "Ad invoice parked in FYI for Ledger."
+        }
+      ]
+    },
+    {
+      "id": "blueprint",
+      "name": "Blueprint",
+      "role": "Product",
+      "title": "Product",
+      "department": "office",
+      "status": "idle",
+      "currentTask": "Buyer-guide PDF is idle until the workshop topic is picked.",
+      "queue": [],
+      "updates": [
+        {
+          "at": "2026-12-11T10:00:00-05:00",
+          "text": "No new pages this week."
+        }
+      ]
+    }
+  ],
+  "approvals": [
+    {
+      "id": "ap-newsletter",
+      "kind": "draft",
+      "title": "Weekly newsletter draft",
+      "owner": "echo",
+      "priority": "high",
+      "createdAt": "2026-12-15T07:55:00-05:00",
+      "summary": "Five Downriver towns, plain voice. Not scheduled.",
+      "context": "Echo wrote this from public city themes. It stays a demo until you approve a real send somewhere else.",
+      "from": "Echo",
+      "completesStep": {
+        "projectId": "weekly-newsletter",
+        "stepId": "approve"
+      },
+      "attachments": [
+        {
+          "name": "downriver-week-draft.txt",
+          "note": "The full draft is in the body. Demo file only."
+        }
+      ],
+      "body": "DEMO DRAFT. Not scheduled. Not a real send.\n\nSubject: Downriver this week, with the numbers out loud\n\nFive towns, one short note.\n\nGrosse Ile. Slower streets, bigger lots, the high end of this market. If someone asks about the island, talk taxes and the day-to-day before you talk finishes.\n\nTrenton. People love the river downtown for a reason. Mid-century houses, steady demand. This note should feel like a neighbor, not a blast.\n\nWoodhaven. Newer construction, a comfortable price per foot. Useful for the buyer comparing it with Brownstown.\n\nAllen Park. I grew up here. The everybody-knows-everybody part is real, and school boundaries still decide more offers than paint color.\n\nBrownstown. Room to grow, newer subdivisions, a quieter commute.\n\nThe quiet thing: a broad online estimate still misses the block. If someone replies, send comps, not cheerleading.\n\n\u2014 David"
+    },
+    {
+      "id": "ap-social",
+      "kind": "social",
+      "title": "Newsletter social post",
+      "owner": "amp",
+      "priority": "normal",
+      "createdAt": "2026-12-15T08:10:00-05:00",
+      "summary": "Short porch version of the weekly note. Amp will not publish it from here.",
+      "context": "Shield has a first read. Approving queues it on this device only.",
+      "from": "Amp",
+      "completesStep": {
+        "projectId": "weekly-newsletter",
+        "stepId": "social"
+      },
+      "attachments": [
+        {
+          "name": "story-frame.png",
+          "note": "No image file is attached in the demo."
+        }
+      ],
+      "body": "DEMO POST. Do not treat this as scheduled.\n\nDownriver this week is five towns and one rule: say the quiet thing out loud.\n\nGrosse Ile, Trenton, Woodhaven, Allen Park, Brownstown. The newsletter is the long version. This is the porch version.\n\nIf you want the numbers behind a block, text me. No script.\n\n\u2014 David\nGo With Goad"
+    },
+    {
+      "id": "ap-leads",
+      "kind": "list",
+      "title": "Lead follow-up list",
+      "owner": "radar",
+      "priority": "high",
+      "createdAt": "2026-12-15T06:45:00-05:00",
+      "summary": "Three web forms. No real people. First texts are drafts.",
+      "context": "Radar recommends a yes on all three. Nothing is texted from this board.",
+      "from": "Radar",
+      "completesStep": {
+        "projectId": "lead-cleanup",
+        "stepId": "approve"
+      },
+      "attachments": [],
+      "body": "DEMO LIST. No real people. No phone numbers.\n\n1. Web form, Trenton, ranch, this morning.\nFirst text: Hey, it's David. Got your note about a Trenton ranch. Want a couple real comps and what that block has been doing?\n\n2. Web form, Allen Park, colonial, yesterday.\nFirst text: David here. Allen Park question came in. I grew up on these streets. Want me to tell you what that price band is actually doing?\n\n3. Web form, Brownstown, newer build, yesterday.\nFirst text: Hey, it's David. Saw the Brownstown question. Happy to compare it with Woodhaven if that helps the decision.\n\nKeeper gets a copy only if one of these books a consult."
+    }
+  ],
+  "projects": [
+    {
+      "id": "weekly-newsletter",
+      "title": "Weekly newsletter",
+      "owner": "echo",
+      "featured": true,
+      "summary": "This week's Downriver note. Five towns, then a social cut.",
+      "detail": "Demo project. Approving the draft ticks the David-approves step on this device only. A real send is not wired up.",
+      "steps": [
+        {
+          "id": "theme",
+          "label": "Pick theme",
+          "done": true
+        },
+        {
+          "id": "events",
+          "label": "Pull local events for Grosse Ile, Trenton, Woodhaven, Allen Park, and Brownstown",
+          "done": true
+        },
+        {
+          "id": "draft",
+          "label": "Write draft",
+          "done": true
+        },
+        {
+          "id": "approve",
+          "label": "David approves",
+          "done": false
+        },
+        {
+          "id": "schedule",
+          "label": "Schedule send",
+          "done": false
+        },
+        {
+          "id": "social",
+          "label": "Cut a social post",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "grew-up-here",
+      "title": "Allen Park Grew Up Here",
+      "owner": "reel",
+      "featured": true,
+      "summary": "Video series. Episode 1 is Allen Park.",
+      "detail": "Atlas is scouting public blocks. No homeowner names. David reviews the cut before Amp posts it.",
+      "steps": [
+        {
+          "id": "blocks",
+          "label": "Lock the Allen Park blocks",
+          "done": true
+        },
+        {
+          "id": "scout",
+          "label": "Scout locations with Atlas",
+          "done": true
+        },
+        {
+          "id": "film",
+          "label": "Film episode 1",
+          "done": false
+        },
+        {
+          "id": "edit",
+          "label": "Edit the cut",
+          "done": false
+        },
+        {
+          "id": "review",
+          "label": "David reviews the cut",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "city-pages",
+      "title": "Local SEO city pages",
+      "owner": "rank",
+      "featured": true,
+      "summary": "Downriver city pages. Four are in. Rockwood is overdue, off to the side.",
+      "detail": "Pages follow the public guide on offmarketmindset.com. This checklist is the demo production tracker, not the live site.",
+      "steps": [
+        {
+          "id": "allen-park",
+          "label": "Allen Park",
+          "done": true
+        },
+        {
+          "id": "trenton",
+          "label": "Trenton",
+          "done": true
+        },
+        {
+          "id": "wyandotte",
+          "label": "Wyandotte",
+          "done": true
+        },
+        {
+          "id": "woodhaven",
+          "label": "Woodhaven",
+          "done": true
+        },
+        {
+          "id": "brownstown",
+          "label": "Brownstown",
+          "done": false
+        },
+        {
+          "id": "grosse-ile",
+          "label": "Grosse Ile",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "lead-cleanup",
+      "title": "Lead follow-up cleanup",
+      "owner": "radar",
+      "featured": true,
+      "summary": "New web forms, tagged by city, waiting on a yes.",
+      "detail": "No real contacts. Approving the list ticks the last step on this device and queues nothing to a phone.",
+      "steps": [
+        {
+          "id": "export",
+          "label": "Export new web forms",
+          "done": true
+        },
+        {
+          "id": "tag",
+          "label": "Tag source city",
+          "done": false
+        },
+        {
+          "id": "texts",
+          "label": "Draft first texts",
+          "done": true
+        },
+        {
+          "id": "approve",
+          "label": "David approves the list",
+          "done": false
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "title": "Winter buyer workshop",
+      "owner": "mentor",
+      "featured": false,
+      "summary": "Outline is waiting on a topic.",
+      "detail": "Mentor will not publish a date until David picks the topic. Demo only.",
+      "steps": [
+        {
+          "id": "shell",
+          "label": "Open the outline shell",
+          "done": true
+        },
+        {
+          "id": "topic",
+          "label": "David picks the topic",
+          "done": false
+        },
+        {
+          "id": "draft",
+          "label": "Draft the one-pager",
+          "done": false
+        }
+      ]
+    }
+  ],
+  "scoreboard": {
+    "metrics": [
+      {
+        "id": "followers",
+        "label": "Followers",
+        "period": "All platforms",
+        "value": 12040,
+        "delta": 2.5,
+        "history": [
+          11506,
+          11552,
+          11607,
+          11639,
+          11672,
+          11697,
+          11742,
+          11801,
+          11825,
+          11862,
+          11889,
+          11928,
+          11987,
+          12040
+        ]
+      },
+      {
+        "id": "engaged",
+        "label": "Engaged",
+        "period": "Last 7 days",
+        "value": 1864,
+        "delta": 6.7,
+        "history": [
+          1664,
+          1672,
+          1682,
+          1700,
+          1713,
+          1730,
+          1748,
+          1761,
+          1781,
+          1796,
+          1809,
+          1821,
+          1834,
+          1864
+        ]
+      },
+      {
+        "id": "leads",
+        "label": "Leads",
+        "period": "Active now",
+        "value": 17,
+        "delta": 12.5,
+        "history": [
+          11,
+          12,
+          12,
+          13,
+          13,
+          14,
+          14,
+          15,
+          15,
+          15,
+          16,
+          16,
+          16,
+          17
+        ]
+      },
+      {
+        "id": "appointments",
+        "label": "Appointments",
+        "period": "This month",
+        "value": 11,
+        "delta": 10.0,
+        "history": [
+          9,
+          9,
+          9,
+          9,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          10,
+          11,
+          11,
+          11
+        ]
+      },
+      {
+        "id": "closings",
+        "label": "Closings",
+        "period": "Last 12 months",
+        "value": 41,
+        "delta": 5.1,
+        "history": [
+          34,
+          35,
+          35,
+          36,
+          36,
+          37,
+          37,
+          38,
+          38,
+          39,
+          39,
+          40,
+          40,
+          41
+        ]
+      }
+    ]
+  },
+  "social": {
+    "platforms": [
+      {
+        "id": "instagram",
+        "name": "Instagram",
+        "handle": "david_goad_mirealtor",
+        "history": [
+          4422,
+          4429,
+          4442,
+          4458,
+          4471,
+          4493,
+          4506,
+          4522,
+          4529,
+          4530,
+          4543,
+          4555,
+          4576,
+          4582,
+          4603,
+          4626,
+          4633,
+          4647,
+          4672,
+          4678,
+          4695,
+          4694,
+          4702,
+          4735,
+          4738,
+          4760,
+          4769,
+          4775,
+          4804,
+          4820
+        ],
+        "posts": [
+          {
+            "id": "ig-1",
+            "title": "December on the Trenton riverwalk",
+            "reach": 4200,
+            "likes": 210,
+            "comments": 18,
+            "postedAt": "2026-12-13T11:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          },
+          {
+            "id": "ig-2",
+            "title": "Allen Park, the block I grew up on",
+            "reach": 3100,
+            "likes": 164,
+            "comments": 22,
+            "postedAt": "2026-12-11T17:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          }
+        ]
+      },
+      {
+        "id": "facebook",
+        "name": "Facebook",
+        "handle": "David Goad, Realtor",
+        "history": [
+          3005,
+          3004,
+          3011,
+          3012,
+          3015,
+          3019,
+          3025,
+          3032,
+          3038,
+          3046,
+          3052,
+          3062,
+          3056,
+          3059,
+          3063,
+          3063,
+          3070,
+          3078,
+          3082,
+          3097,
+          3090,
+          3097,
+          3109,
+          3116,
+          3118,
+          3120,
+          3120,
+          3126,
+          3130,
+          3140
+        ],
+        "posts": [
+          {
+            "id": "fb-1",
+            "title": "Woodhaven or Brownstown? The plain version",
+            "reach": 2800,
+            "likes": 96,
+            "comments": 14,
+            "postedAt": "2026-12-12T09:30:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          },
+          {
+            "id": "fb-2",
+            "title": "What a Downriver estimate misses",
+            "reach": 1900,
+            "likes": 74,
+            "comments": 9,
+            "postedAt": "2026-12-09T12:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          }
+        ]
+      },
+      {
+        "id": "tiktok",
+        "name": "TikTok",
+        "handle": "davidgoadmirealtor",
+        "history": [
+          1852,
+          1861,
+          1868,
+          1886,
+          1897,
+          1915,
+          1932,
+          1943,
+          1955,
+          1970,
+          1989,
+          1999,
+          2007,
+          2030,
+          2043,
+          2057,
+          2066,
+          2084,
+          2102,
+          2110,
+          2125,
+          2138,
+          2156,
+          2172,
+          2185,
+          2192,
+          2203,
+          2225,
+          2242,
+          2260
+        ],
+        "posts": [
+          {
+            "id": "tt-1",
+            "title": "Say the quiet thing out loud",
+            "reach": 18600,
+            "likes": 940,
+            "comments": 61,
+            "postedAt": "2026-12-14T19:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          },
+          {
+            "id": "tt-2",
+            "title": "School boundary, not the paint",
+            "reach": 9200,
+            "likes": 410,
+            "comments": 27,
+            "postedAt": "2026-12-10T18:30:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          }
+        ]
+      },
+      {
+        "id": "youtube",
+        "name": "YouTube",
+        "handle": "david_goad_mi_realtor",
+        "history": [
+          542,
+          543,
+          546,
+          551,
+          555,
+          558,
+          561,
+          563,
+          566,
+          569,
+          573,
+          577,
+          581,
+          583,
+          585,
+          591,
+          594,
+          597,
+          600,
+          604,
+          608,
+          611,
+          615,
+          617,
+          622,
+          624,
+          628,
+          631,
+          633,
+          640
+        ],
+        "posts": [
+          {
+            "id": "yt-1",
+            "title": "Downriver in five minutes",
+            "reach": 1400,
+            "likes": 68,
+            "comments": 7,
+            "postedAt": "2026-12-08T15:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          },
+          {
+            "id": "yt-2",
+            "title": "A walk through Wyandotte",
+            "reach": 980,
+            "likes": 41,
+            "comments": 4,
+            "postedAt": "2026-12-04T15:00:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          }
+        ]
+      },
+      {
+        "id": "x",
+        "name": "X",
+        "handle": "dgoad16",
+        "history": [
+          1103,
+          1105,
+          1105,
+          1107,
+          1112,
+          1117,
+          1120,
+          1120,
+          1122,
+          1127,
+          1128,
+          1131,
+          1136,
+          1137,
+          1141,
+          1144,
+          1143,
+          1146,
+          1151,
+          1150,
+          1154,
+          1157,
+          1160,
+          1161,
+          1162,
+          1166,
+          1169,
+          1171,
+          1178,
+          1180
+        ],
+        "posts": [
+          {
+            "id": "x-1",
+            "title": "Comps, not cheerleading",
+            "reach": 2400,
+            "likes": 38,
+            "comments": 6,
+            "postedAt": "2026-12-14T08:15:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          },
+          {
+            "id": "x-2",
+            "title": "Grosse Ile is a pace, not a slogan",
+            "reach": 1600,
+            "likes": 22,
+            "comments": 3,
+            "postedAt": "2026-12-07T08:15:00-05:00",
+            "note": "Demo performance. Not a live pull."
+          }
+        ]
+      }
+    ]
+  },
+  "emails": [
+    {
+      "id": "em-lender",
+      "bucket": "needs_reply",
+      "priority": "high",
+      "fromType": "lender",
+      "fromName": "Northline Lending desk",
+      "subject": "Pre-approval timing for the Hale file",
+      "receivedAt": "2026-12-15T06:12:00-05:00",
+      "waitingOn": "",
+      "preview": "Can you confirm the Hale file is still aiming to write this week?",
+      "body": "David,\n\nDemo message. Not a real lender and not a real buyer.\n\nCan you confirm the Hale file is still aiming to write this week? We can refresh the pre-approval letter tomorrow morning if the price band is still the Trenton ranch range.\n\nNo documents are attached in this demo.\n\n\u2014 Northline Lending desk",
+      "suggestedReply": "Thanks for the nudge. The Hale file is still active. I will confirm the price band after today's showing and reply if we need a refreshed letter.\n\n\u2014 David"
+    },
+    {
+      "id": "em-title",
+      "bucket": "needs_reply",
+      "priority": "high",
+      "fromType": "title",
+      "fromName": "River Title desk",
+      "subject": "Name affidavit still open on the Chen file",
+      "receivedAt": "2026-12-15T07:40:00-05:00",
+      "waitingOn": "",
+      "preview": "We still need the affidavit before we can clear the name.",
+      "body": "David,\n\nDemo title note. Not a real file.\n\nThe Chen file still has a name affidavit open. Nothing is recorded from this board. Reply if you want Loop to chase it.\n\n\u2014 River Title desk",
+      "suggestedReply": "Got it. I will have Loop confirm what is still open on the Chen file and reply today.\n\n\u2014 David"
+    },
+    {
+      "id": "em-photo",
+      "bucket": "needs_reply",
+      "priority": "normal",
+      "fromType": "vendor",
+      "fromName": "Lakeshore Photo Co.",
+      "subject": "Thursday window for the Wyandotte colonial",
+      "receivedAt": "2026-12-15T08:05:00-05:00",
+      "waitingOn": "",
+      "preview": "We can shoot Thursday at 1:30 or Friday morning.",
+      "body": "David,\n\nDemo vendor note.\n\nThursday at 1:30 still works for the Wyandotte colonial, or Friday at 9. Tell us which to hold. No address is in this demo.\n\n\u2014 Lakeshore Photo Co.",
+      "suggestedReply": "Hold Thursday at 1:30. I will be there with the seller file. If the light is bad we will use the Friday backup.\n\n\u2014 David"
+    },
+    {
+      "id": "em-access",
+      "bucket": "needs_reply",
+      "priority": "high",
+      "fromType": "agent",
+      "fromName": "Listing desk, Trenton ranch",
+      "subject": "Access note for today's showing",
+      "receivedAt": "2026-12-15T08:50:00-05:00",
+      "waitingOn": "",
+      "preview": "Use the side gate. Alarm is off for the window.",
+      "body": "David,\n\nDemo cooperating note. Not a real listing agent.\n\nFor the 9:15 showing, use the side gate. The alarm is off for that window. Please text when you are out. No street address in this demo.\n\n\u2014 Listing desk",
+      "suggestedReply": "Thanks. We will use the side gate and I will text when we are out.\n\n\u2014 David"
+    },
+    {
+      "id": "em-hoa",
+      "bucket": "waiting",
+      "priority": "normal",
+      "fromType": "client",
+      "fromName": "Reese Coleman",
+      "subject": "HOA resale packet",
+      "receivedAt": "2026-12-14T15:10:00-05:00",
+      "waitingOn": "HOA packet",
+      "preview": "The packet was requested. Nothing has come back yet.",
+      "body": "David,\n\nDemo client note. Reese Coleman is not a real person.\n\nI requested the resale packet yesterday. The office said it can take a couple of days. I will forward it when it lands.\n\n\u2014 Reese",
+      "suggestedReply": "Thanks for requesting it. We are fine as long as it is here before clear-to-close. Send it when it lands and Loop will log it.\n\n\u2014 David"
+    },
+    {
+      "id": "em-offer",
+      "bucket": "waiting",
+      "priority": "normal",
+      "fromType": "agent",
+      "fromName": "Cooperating desk, Allen Park",
+      "subject": "Offer response timing",
+      "receivedAt": "2026-12-14T18:20:00-05:00",
+      "waitingOn": "Listing side",
+      "preview": "They said they will answer by Wednesday at 5.",
+      "body": "David,\n\nDemo agent note.\n\nOn the Nguyen offer, the listing side said they will answer by Wednesday at 5. I will ping you when I hear.\n\n\u2014 Cooperating desk",
+      "suggestedReply": "Appreciate it. Wednesday at 5 is the line I am using with my buyer. Ping me either way.\n\n\u2014 David"
+    },
+    {
+      "id": "em-office",
+      "bucket": "fyi",
+      "priority": "low",
+      "fromType": "agent",
+      "fromName": "Office admin",
+      "subject": "Thursday floor meeting, Southgate",
+      "receivedAt": "2026-12-14T09:00:00-05:00",
+      "waitingOn": "",
+      "preview": "Floor meeting Thursday at 10. No agenda attached.",
+      "body": "Team,\n\nDemo office note.\n\nFloor meeting Thursday at 10 in Southgate. No agenda in this demo. Come if you can.\n\n\u2014 Office admin",
+      "suggestedReply": "No reply needed. I will be there if the Wyandotte photos wrap on time.\n\n\u2014 David"
+    },
+    {
+      "id": "em-invoice",
+      "bucket": "fyi",
+      "priority": "low",
+      "fromType": "vendor",
+      "fromName": "Ad desk",
+      "subject": "December ad invoice posted",
+      "receivedAt": "2026-12-13T11:30:00-05:00",
+      "waitingOn": "",
+      "preview": "December invoice is in. Ledger has the demo total.",
+      "body": "David,\n\nDemo invoice notice. Not a real bill.\n\nDecember ads posted at the demo total already on the money panel. Ledger has it. Nothing to pay from this screen.\n\n\u2014 Ad desk",
+      "suggestedReply": "Thanks. Ledger has it on the demo snapshot.\n\n\u2014 David"
+    }
+  ],
+  "clients": [
+    {
+      "id": "c-ellis",
+      "name": "Morgan Ellis",
+      "side": "buyer",
+      "stage": "lead",
+      "city": "Taylor",
+      "property": "Ranch",
+      "next": {
+        "label": "Consult",
+        "at": "2026-12-18T16:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Book the consult",
+          "who": "david",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-14T09:00:00-05:00",
+          "label": "Web form, Taylor ranch question."
+        },
+        {
+          "at": "2026-12-15T08:00:00-05:00",
+          "label": "Radar tagged it. No consult booked yet."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Buyer agency disclosure",
+          "status": "missing"
+        },
+        {
+          "id": "d2",
+          "label": "Pre-approval",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "c-patel",
+      "name": "Sam Patel",
+      "side": "buyer",
+      "stage": "search",
+      "city": "Woodhaven",
+      "property": "Colonial",
+      "next": {
+        "label": "Search recap",
+        "at": "2026-12-18T12:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Send a three-comp range",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Log the tour notes",
+          "who": "keeper",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-08T10:00:00-05:00",
+          "label": "Consult done. Wants newer construction."
+        },
+        {
+          "at": "2026-12-13T13:00:00-05:00",
+          "label": "Toured two Woodhaven subdivisions. Demo only."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Buyer agency disclosure",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Pre-approval",
+          "status": "in"
+        }
+      ]
+    },
+    {
+      "id": "c-hale",
+      "name": "Jordan Hale",
+      "side": "buyer",
+      "stage": "showing",
+      "city": "Trenton",
+      "property": "Ranch",
+      "next": {
+        "label": "Showing",
+        "at": "2026-12-15T09:15:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Confirm access notes before the 9:15 showing",
+          "who": "david",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-10T11:00:00-05:00",
+          "label": "Consult. Trenton ranch range."
+        },
+        {
+          "at": "2026-12-15T08:50:00-05:00",
+          "label": "Listing desk sent the side-gate note."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Buyer agency disclosure",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Pre-approval",
+          "status": "in"
+        }
+      ]
+    },
+    {
+      "id": "c-nguyen",
+      "name": "Casey Nguyen",
+      "side": "buyer",
+      "stage": "offer",
+      "city": "Allen Park",
+      "property": "Colonial",
+      "next": {
+        "label": "Response due",
+        "at": "2026-12-17T17:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Review the counter plan",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Watch the Wednesday 5 o'clock line",
+          "who": "closer",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-12T16:00:00-05:00",
+          "label": "Offer sent. Demo terms only."
+        },
+        {
+          "at": "2026-12-14T18:20:00-05:00",
+          "label": "Listing side said Wednesday at 5."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Buyer agency disclosure",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Pre-approval",
+          "status": "in"
+        },
+        {
+          "id": "d3",
+          "label": "Offer draft",
+          "status": "signed"
+        }
+      ]
+    },
+    {
+      "id": "c-chen",
+      "name": "Riley Chen",
+      "side": "buyer",
+      "stage": "contract",
+      "city": "Grosse Ile",
+      "property": "Cottage",
+      "next": {
+        "label": "Financing",
+        "at": "2026-12-21T15:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Check lender status",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Clear the name affidavit",
+          "who": "loop",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-06T15:00:00-05:00",
+          "label": "Under contract. Demo dates."
+        },
+        {
+          "at": "2026-12-15T07:40:00-05:00",
+          "label": "Title flagged the affidavit."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Purchase agreement",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Name affidavit",
+          "status": "missing"
+        },
+        {
+          "id": "d3",
+          "label": "Earnest receipt",
+          "status": "in"
+        }
+      ]
+    },
+    {
+      "id": "c-dalton",
+      "name": "Remy Dalton",
+      "side": "buyer",
+      "stage": "closed",
+      "city": "Lincoln Park",
+      "property": "Bungalow",
+      "next": {
+        "label": "Closed",
+        "at": "2026-12-02T11:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Keeper check-in next month",
+          "who": "keeper",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-02T11:00:00-05:00",
+          "label": "Closed. Demo file."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Closing statement",
+          "status": "in"
+        }
+      ]
+    },
+    {
+      "id": "c-okonkwo",
+      "name": "Jamie Okonkwo",
+      "side": "seller",
+      "stage": "consult",
+      "city": "Flat Rock",
+      "property": "Ranch",
+      "next": {
+        "label": "Pricing consult",
+        "at": "2026-12-19T10:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Pull the Flat Rock comp set",
+          "who": "david",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-13T09:30:00-05:00",
+          "label": "Inbound seller question. Demo only."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Listing agreement",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "c-alvarez",
+      "name": "Drew Alvarez",
+      "side": "seller",
+      "stage": "prep",
+      "city": "Lincoln Park",
+      "property": "Colonial",
+      "next": {
+        "label": "Photo plan",
+        "at": "2026-12-18T13:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Walk the fix-first list",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Book photos",
+          "who": "loop",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-09T14:00:00-05:00",
+          "label": "Listing consult. Prep, not live."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Listing agreement",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Seller disclosure",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "c-brooks",
+      "name": "Avery Brooks",
+      "side": "seller",
+      "stage": "live",
+      "city": "Wyandotte",
+      "property": "Colonial",
+      "next": {
+        "label": "Photos",
+        "at": "2026-12-15T13:30:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Confirm Thursday 1:30 with the photographer",
+          "who": "david",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-11T10:00:00-05:00",
+          "label": "Went live in the demo pipeline."
+        },
+        {
+          "at": "2026-12-15T08:05:00-05:00",
+          "label": "Photo company offered Thursday or Friday."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Listing agreement",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Seller disclosure",
+          "status": "signed"
+        }
+      ]
+    },
+    {
+      "id": "c-harper",
+      "name": "Quinn Harper",
+      "side": "seller",
+      "stage": "inspection",
+      "city": "Southgate",
+      "property": "Colonial",
+      "next": {
+        "label": "Inspection deadline",
+        "at": "2026-12-16T17:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Get the inspection report into the folder",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Log repair asks",
+          "who": "loop",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-12T09:00:00-05:00",
+          "label": "Inspection ordered."
+        },
+        {
+          "at": "2026-12-15T08:30:00-05:00",
+          "label": "Loop blocked. Report is not in the folder."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Purchase agreement",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Inspection report",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "c-singh",
+      "name": "Parker Singh",
+      "side": "seller",
+      "stage": "appraisal",
+      "city": "Riverview",
+      "property": "Ranch",
+      "next": {
+        "label": "Appraisal",
+        "at": "2026-12-18T12:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Call after the appraiser leaves",
+          "who": "david",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-10T15:00:00-05:00",
+          "label": "Appraisal ordered for Dec 18."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Purchase agreement",
+          "status": "signed"
+        },
+        {
+          "id": "d2",
+          "label": "Appraisal",
+          "status": "missing"
+        }
+      ]
+    },
+    {
+      "id": "c-coleman",
+      "name": "Reese Coleman",
+      "side": "seller",
+      "stage": "clear",
+      "city": "Brownstown",
+      "property": "Colonial",
+      "next": {
+        "label": "Closing",
+        "at": "2026-12-24T10:00:00-05:00"
+      },
+      "todos": [
+        {
+          "id": "t1",
+          "label": "Confirm HOA packet is in before close",
+          "who": "david",
+          "done": false
+        },
+        {
+          "id": "t2",
+          "label": "Schedule the final walk",
+          "who": "closer",
+          "done": false
+        }
+      ],
+      "timeline": [
+        {
+          "at": "2026-12-09T11:00:00-05:00",
+          "label": "Clear to close, pending the packet."
+        },
+        {
+          "at": "2026-12-14T15:10:00-05:00",
+          "label": "Seller requested the HOA packet."
+        }
+      ],
+      "documents": [
+        {
+          "id": "d1",
+          "label": "Clear to close",
+          "status": "in"
+        },
+        {
+          "id": "d2",
+          "label": "HOA resale packet",
+          "status": "missing"
+        },
+        {
+          "id": "d3",
+          "label": "Closing statement",
+          "status": "missing"
+        }
+      ]
+    }
+  ],
+  "today": [
+    {
+      "id": "td-1",
+      "date": "2026-12-15",
+      "time": "09:15",
+      "kind": "showing",
+      "title": "Showing, Trenton ranch",
+      "place": "Trenton",
+      "detail": "Buyer file Jordan Hale. Side gate. Text the listing desk when you are out. Demo only.",
+      "clientId": "c-hale"
+    },
+    {
+      "id": "td-2",
+      "date": "2026-12-15",
+      "time": "11:00",
+      "kind": "deadline",
+      "title": "Newsletter approval cutoff",
+      "place": "Desk",
+      "detail": "Echo is holding the draft. Amp will not cut the post until you answer.",
+      "clientId": ""
+    },
+    {
+      "id": "td-3",
+      "date": "2026-12-15",
+      "time": "13:30",
+      "kind": "photos",
+      "title": "Photos, Wyandotte colonial",
+      "place": "Wyandotte",
+      "detail": "Avery Brooks file. Lakeshore Photo can also do Friday at 9.",
+      "clientId": "c-brooks"
+    },
+    {
+      "id": "td-4",
+      "date": "2026-12-15",
+      "time": "16:00",
+      "kind": "call",
+      "title": "Appraisal check-in",
+      "place": "Call",
+      "detail": "Parker Singh file. Appraisal itself is Thursday. This is a status call.",
+      "clientId": "c-singh"
+    }
+  ],
+  "deadlines": [
+    {
+      "id": "dl-1",
+      "kind": "inspection",
+      "label": "Inspection",
+      "clientId": "c-harper",
+      "dueAt": "2026-12-16T17:00:00-05:00"
+    },
+    {
+      "id": "dl-2",
+      "kind": "appraisal",
+      "label": "Appraisal",
+      "clientId": "c-singh",
+      "dueAt": "2026-12-18T12:00:00-05:00"
+    },
+    {
+      "id": "dl-3",
+      "kind": "financing",
+      "label": "Financing",
+      "clientId": "c-chen",
+      "dueAt": "2026-12-21T15:00:00-05:00"
+    },
+    {
+      "id": "dl-4",
+      "kind": "closing",
+      "label": "Closing",
+      "clientId": "c-coleman",
+      "dueAt": "2026-12-24T10:00:00-05:00"
+    }
+  ],
+  "money": {
+    "mtdIncome": 8200,
+    "mtdExpenses": 1460,
+    "note": "Demo snapshot from Ledger. Not the books. Not a real commission.",
+    "pending": [
+      {
+        "id": "m1",
+        "label": "Wyandotte colonial",
+        "city": "Wyandotte",
+        "side": "seller",
+        "stage": "Live",
+        "amount": 6800,
+        "expected": "2026-12-24"
+      },
+      {
+        "id": "m2",
+        "label": "Grosse Ile cottage",
+        "city": "Grosse Ile",
+        "side": "buyer",
+        "stage": "Under contract",
+        "amount": 9400,
+        "expected": "2027-01-08"
+      },
+      {
+        "id": "m3",
+        "label": "Riverview ranch",
+        "city": "Riverview",
+        "side": "seller",
+        "stage": "Appraisal",
+        "amount": 5100,
+        "expected": "2027-01-06"
+      }
+    ],
+    "expenses": [
+      {
+        "id": "x1",
+        "label": "Ads",
+        "amount": 610
+      },
+      {
+        "id": "x2",
+        "label": "Signs and photos",
+        "amount": 420
+      },
+      {
+        "id": "x3",
+        "label": "Software",
+        "amount": 180
+      },
+      {
+        "id": "x4",
+        "label": "Fuel and misc",
+        "amount": 250
+      }
+    ]
+  },
+  "content": [
+    {
+      "id": "c1",
+      "date": "2026-12-15",
+      "time": "11:00",
+      "title": "IG story. Trenton riverwalk in December",
+      "channel": "Instagram",
+      "owner": "amp",
+      "status": "scheduled",
+      "note": "Demo slot. Not actually scheduled on the account."
+    },
+    {
+      "id": "c2",
+      "date": "2026-12-16",
+      "time": "12:30",
+      "title": "TikTok. Say the quiet thing out loud",
+      "channel": "TikTok",
+      "owner": "reel",
+      "status": "scheduled",
+      "note": "Demo slot."
+    },
+    {
+      "id": "c3",
+      "date": "2026-12-17",
+      "time": "09:00",
+      "title": "Weekly newsletter send",
+      "channel": "Email",
+      "owner": "echo",
+      "status": "blocked",
+      "note": "Waiting on David's approval."
+    },
+    {
+      "id": "c4",
+      "date": "2026-12-17",
+      "time": "16:00",
+      "title": "Facebook. Allen Park grew up here teaser",
+      "channel": "Facebook",
+      "owner": "amp",
+      "status": "draft",
+      "note": "Draft only."
+    },
+    {
+      "id": "c5",
+      "date": "2026-12-18",
+      "time": "15:00",
+      "title": "YouTube short. Woodhaven street check",
+      "channel": "YouTube",
+      "owner": "reel",
+      "status": "scheduled",
+      "note": "Demo slot."
+    },
+    {
+      "id": "c6",
+      "date": "2026-12-19",
+      "time": "10:00",
+      "title": "IG carousel. Five cities, one week",
+      "channel": "Instagram",
+      "owner": "echo",
+      "status": "draft",
+      "note": "Depends on the newsletter yes."
+    }
+  ],
+  "alerts": [
+    {
+      "id": "al-1",
+      "level": "stuck",
+      "agent": "loop",
+      "text": "Loop is blocked. The Harper inspection report is not in the folder, and the deadline is tomorrow."
+    },
+    {
+      "id": "al-2",
+      "level": "overdue",
+      "agent": "rank",
+      "text": "Rockwood city page was due yesterday. Woodhaven is the one Rank is writing now."
+    },
+    {
+      "id": "al-3",
+      "level": "lead",
+      "agent": "radar",
+      "text": "Two new web forms overnight. Trenton ranch and Allen Park colonial. No names on this board."
+    }
+  ],
+  "tasks": []
+}
